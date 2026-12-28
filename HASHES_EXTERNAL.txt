@@ -1,0 +1,6 @@
+# Not shipped under these names. Binaries built with g++ 14.2, -O3 -march=native -std=c++17, on x86-64.
+bffb928f9ee9c04283efe627eac4a6e8a31ee3850db405c6af7c3c8c70384eea  c638.txt (= data/c638.txt.xz decompressed)
+e8643e49ce57f7984b0b4dd670a886d5db3adf70924a9fc7444f42e04a9e9425  excl.cpp (github.com/palmentropyc/erdos-1016 at 2f1ef0c, code/excl.cpp)
+19d99f87c3673e4da59e57d31d32e83688df2f0d8aa274cf7df3ca51a3f52452  census.cpp (same repository, code/census.cpp)
+e019bb4e0e4097136dcabb082e5c13048d3d2d7efc20f6450bcb72a6dba1aea4  excl (binary of excl.cpp used in the reference pass)
+26512f76e0bb338426a26f289ed53ed09d026eb17db1533b8ff06bcef49a5dd2  excl_rapido (binary of code/excl_rapido.cpp used in our pass)
