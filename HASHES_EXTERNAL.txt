@@ -4,3 +4,11 @@ e8643e49ce57f7984b0b4dd670a886d5db3adf70924a9fc7444f42e04a9e9425  excl.cpp (gith
 19d99f87c3673e4da59e57d31d32e83688df2f0d8aa274cf7df3ca51a3f52452  census.cpp (same repository, code/census.cpp)
 e019bb4e0e4097136dcabb082e5c13048d3d2d7efc20f6450bcb72a6dba1aea4  excl (binary of excl.cpp used in the reference pass)
 26512f76e0bb338426a26f289ed53ed09d026eb17db1533b8ff06bcef49a5dd2  excl_rapido (binary of code/excl_rapido.cpp used in our pass)
+# Added in v2.0 (29 Dec 2026). Same compiler (g++ 14.2, x86-64 Linux); build flags as in README "Reproduce".
+4994530a8348124cd36068a9325050fbb2a239335178fb2c6c51eacbd38ecb1c  c428.txt (= data/c428.txt.xz decompressed; made with census.cpp above as "census 9 428")
+64adf4afdc8bd9db69b0e27e8e6f5703ca641168aa9a6d91335e96cd6e14c838  c498.txt (= awk '$NF>=498' c428.txt), the input of the n >= 500 runs
+f4d9e2a46f83e9f06542824a5c8b9ade9874a73979e0d5243415a3659aaedcb5  excl_hibrido (binary of code/excl_hibrido.cpp, -std=c++20 -Wall -Wextra -Werror -O3 -march=x86-64-v2; every chunk of the band pass)
+7a1f7336dfae3b0093a425cd6b3a3c99e1a575c17383a8a8f11625032fe00767  cruce (binary of code/cruce.cpp, -std=c++17 -O3 -march=x86-64-v2 -static; every chunk of the cross pass)
+a9e627a380dd02a26e801d5fa5a4d42fcd1130a122cf10f196067904118aa6e3  excl_astra (binary of code/excl_astra.cpp, -std=c++20 -O3 -march=native, Intel Core i5-13500)
+7ba0338709b008205a4e68b5e28a10557e649118ae0edb0d046c4ef5d248f7b6  comprueba (binary of code/comprueba.cpp, -std=c++17 -O3 -march=native, same machine)
+0944005cbcd9b345fc30ac8eb0e563f82fe93c64c91ef820bb117c1bdcd31193  corto (binary of code/corto.cpp, -std=c++17 -O3 -march=native, same machine)
