@@ -71,14 +71,18 @@ solution, and none failed. To check this from the archived outputs: `python3 cod
   the 10-chord graph at n1 = 640, and following each solution down the program's own search tree. No solution was
   ever pruned, and two deliberately broken rules were caught. The referee also rebuilt and reran one chunk (262) with
   identical output.
+- **Seijo's `excl2.cpp` at n1 = 640 (added 29 Dec 2026, after submission).** Run unchanged over all 400 parts. It
+  enumerates the matchings itself, does not use `c638.txt`, and finds **no solution**. It searched 102,586 diagrams,
+  the same number as our list, in 26.6 G nodes. At n1 = 668 it reproduces Seijo's published figures exactly. Outputs
+  and builds: `data/excl2/`.
 - **Not done.** A full k = 9 positive control (recovering Hongthawee's 9-chord graph through the complete search):
   it did not finish within a 25-minute timeout at n1 = 397, nor within 2 minutes per diagram at n1 = 300.
 
 ## Limits
 
 - Both passes rest on the same reduction (Seijo's), so an error in it would affect both.
-- `excl_rapido` follows `excl.cpp` closely. Seijo's second program, `excl2.cpp`, is more independent, but it was not
-  run at n1 = 640.
+- `excl_rapido` follows `excl.cpp` closely. Seijo's second program, `excl2.cpp`, is more independent. It was not run
+  at n1 = 640 for the submission; it has been since (see "Checks").
 - The extra rules are proved by hand, not formally.
 - Going below 640 is expensive: on a sample, n1 = 630 costs at least seven times as much as 640.
 
